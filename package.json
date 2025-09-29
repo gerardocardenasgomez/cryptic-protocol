@@ -1,0 +1,19 @@
+{
+    "name": "cryptic-protocol",
+    "private": true,
+    "version": "0.0.0",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc && vite build",
+        "preview": "vite preview",
+        "as:build": "asc assembly/index.ts -o build/optimized.wasm -t build/optimized.wat -b esm -O",
+        "as:build:debug": "asc assembly/index.ts -o build/untouched.wasm -t build/untouched.wat -b esm --debug",
+        "as:watch": "asc assembly/index.ts -o build/untouched.wasm -t build/untouched.wat -b esm --debug --watch"
+    },
+	"devDependencies": {
+		"@assemblyscript/loader": "^0.28.8",
+		"assemblyscript": "^0.28.8",
+		"typescript": "^5.9.2",
+		"vite": "^7.1.7"
+	}
+}
